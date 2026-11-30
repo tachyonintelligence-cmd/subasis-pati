@@ -1,2 +1,5 @@
-# subasis-pati
-Digital visiting card — Subasis Pati [cb:48c49976-c07e-4275-a511-2dd25d8940eb]
+# Subasis Pati — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/subasis-pati/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
